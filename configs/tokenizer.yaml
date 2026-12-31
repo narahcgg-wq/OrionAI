@@ -1,0 +1,17 @@
+tokenizer:
+  name: ORION BPE
+  version: V1
+  algorithm: byte_level_bpe
+  vocab_size: 8192
+  min_frequency: 2
+  special_tokens:
+    - "[PAD]"
+    - "[UNK]"
+    - "[BOS]"
+    - "[EOS]"
+    - "[SYSTEM]"
+    - "[USER]"
+    - "[ASSISTANT]"
+    - "[TOOL]"
+  corpus_directory: data/raw
+  output_file: data/tokenizer/tokenizer.json

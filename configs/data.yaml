@@ -1,0 +1,23 @@
+dataset: HuggingFaceFW/fineweb-2
+revision: af9c13333eb981300149d5ca60a8e9d659b276b9
+dataset_license: odc-by
+
+# Begin with verified languages. Expand only after the pilot is evaluated.
+language_configs:
+  - kan_Knda
+  - hin_Deva
+
+max_languages: 2
+
+# Per-configuration limits. These are deliberately conservative.
+max_scanned_per_language: 1000
+max_documents_per_language: 250
+
+# Document quality controls.
+min_chars: 100
+max_chars: 20000
+min_language_score: 0.5
+max_line_repeat_ratio: 0.5
+
+database: data/processed/orion_data.sqlite3
+output: data/processed/pretraining.jsonl
