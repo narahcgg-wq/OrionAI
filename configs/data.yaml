@@ -7,7 +7,7 @@ language_configs:
   - kan_Knda
   - hin_Deva
 
-max_languages: 2
+max_languages: 12
 
 # Per-configuration limits. These are deliberately conservative.
 max_scanned_per_language: 1000

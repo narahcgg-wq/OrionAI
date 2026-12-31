@@ -1,0 +1,19 @@
+{
+  "tokenizer": "ORION BPE",
+  "version": "V1",
+  "algorithm": "Byte-Level BPE",
+  "target_vocab_size": 8192,
+  "actual_vocab_size": 7755,
+  "min_frequency": 2,
+  "special_tokens": [
+    "[PAD]",
+    "[UNK]",
+    "[BOS]",
+    "[EOS]",
+    "[SYSTEM]",
+    "[USER]",
+    "[ASSISTANT]",
+    "[TOOL]"
+  ],
+  "training_files": 2
+}
